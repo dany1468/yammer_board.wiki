@@ -16,3 +16,8 @@ Welcome to the yammer_board wiki!
 - [shakacode/react_on_rails](https://github.com/shakacode/react_on_rails)
   - [shakacode/react-webpack-rails-tutorial](https://github.com/shakacode/react-webpack-rails-tutorial)
 - [netguru/react_webpack_rails](https://github.com/netguru/react_webpack_rails)
+
+## Lib
+
+- https://github.com/mzabriskie/axios
+- https://lodash.com/
