@@ -21,3 +21,9 @@ Welcome to the yammer_board wiki!
 
 - https://github.com/mzabriskie/axios
 - https://lodash.com/
+
+## API to Model
+
+- [whichdigital/active-rest-client](https://github.com/whichdigital/active-rest-client)
+- [wegowise/remotely](https://github.com/wegowise/remotely)
+- [carwow/restful_resource](https://github.com/carwow/restful_resource)
