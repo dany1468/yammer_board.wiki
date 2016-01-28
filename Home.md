@@ -28,9 +28,12 @@ Welcome to the yammer_board wiki!
 - [wegowise/remotely](https://github.com/wegowise/remotely)
 - [carwow/restful_resource](https://github.com/carwow/restful_resource)
 
-# node / Webpack
+# node / webpack
 
-## Webpack Loaders
+## webpack Loaders
 
 - [webpack/expose-loader](https://github.com/webpack/expose-loader)
   - 指定したプロパティを global のコンテキストで利用できるようにする
+- [webpack/imports-loader](https://github.com/webpack/imports-loader)
+  - ファイル内で imports を各代わりに、webpack で指定できるぽい。bootstrap とか暗黙で jquery に依存してるモジュールとかに使ったり。
+- [SHIMMING MODULES - webpack](https://webpack.github.io/docs/shimming-modules.html)
