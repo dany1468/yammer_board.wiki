@@ -37,3 +37,9 @@ Welcome to the yammer_board wiki!
 - [webpack/imports-loader](https://github.com/webpack/imports-loader)
   - ファイル内で imports を各代わりに、webpack で指定できるぽい。bootstrap とか暗黙で jquery に依存してるモジュールとかに使ったり。
 - [SHIMMING MODULES - webpack](https://webpack.github.io/docs/shimming-modules.html)
+
+## webpack plugins
+
+- [CommonsChunkPlugin](https://github.com/webpack/docs/wiki/optimization#multi-page-app)
+  - 複数ページで別々のスクリプトファイルを利用している場合に、共通部分を１つのファイルにまとめたいようなケースで利用する。上手く import を解析して共通モジュールをまとめてくれるのかな。
+  - これを利用すると当然ながら、共通を切り出したファイルとエントリポイント用のファイルの２つをロードするようになる。
