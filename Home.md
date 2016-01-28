@@ -27,3 +27,10 @@ Welcome to the yammer_board wiki!
 - [whichdigital/active-rest-client](https://github.com/whichdigital/active-rest-client)
 - [wegowise/remotely](https://github.com/wegowise/remotely)
 - [carwow/restful_resource](https://github.com/carwow/restful_resource)
+
+# node / Webpack
+
+## Webpack Loaders
+
+- [webpack/expose-loader](https://github.com/webpack/expose-loader)
+  - 指定したプロパティを global のコンテキストで利用できるようにする
