@@ -43,3 +43,11 @@ Welcome to the yammer_board wiki!
 - [CommonsChunkPlugin](https://github.com/webpack/docs/wiki/optimization#multi-page-app)
   - 複数ページで別々のスクリプトファイルを利用している場合に、共通部分を１つのファイルにまとめたいようなケースで利用する。上手く import を解析して共通モジュールをまとめてくれるのかな。
   - これを利用すると当然ながら、共通を切り出したファイルとエントリポイント用のファイルの２つをロードするようになる。
+- [DefinePlugin](https://webpack.github.io/docs/list-of-plugins.html#defineplugin)
+  - dependency Injection の plugin として紹介されている
+  - `process.env.NODE_ENV` を webpack 内に流す用途で使われていることが多い
+    - http://qiita.com/okmttdhr/items/03f0e1744dcc396c9401
+  - `.env` ファイル（ `node-env-file` ）との組み合わせに使われることも
+    - http://qiita.com/mikakane/items/5ab96c4c7e187ab6c9f1
+- [ProvidePlugin](https://webpack.github.io/docs/list-of-plugins.html#provideplugin)
+  - exports loader っぽい。
