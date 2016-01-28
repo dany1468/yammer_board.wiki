@@ -51,3 +51,10 @@ Welcome to the yammer_board wiki!
     - http://qiita.com/mikakane/items/5ab96c4c7e187ab6c9f1
 - [ProvidePlugin](https://webpack.github.io/docs/list-of-plugins.html#provideplugin)
   - exports loader っぽい。
+
+## Hot Reloading
+
+- [gaearon/react-transform-hmr](https://github.com/gaearon/react-transform-hmr)
+  - Hot Reloading に必要な plugin
+  - [Using React with Webpack Tutorial](https://blog.risingstack.com/using-react-with-webpack-tutorial/)
+  - [Webpack Hot Reloading and React](http://ctheu.com/2015/12/29/webpack-hot-reloading-and-react-how/)
