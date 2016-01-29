@@ -54,7 +54,11 @@ Welcome to the yammer_board wiki!
 
 ## Hot Reloading
 
+- [gaearon/react-hot-loader](https://github.com/gaearon/react-hot-loader)
+  - ここを読む！ https://gaearon.github.io/react-hot-loader/getstarted/
 - [gaearon/react-transform-hmr](https://github.com/gaearon/react-transform-hmr)
   - Hot Reloading に必要な plugin
   - [Using React with Webpack Tutorial](https://blog.risingstack.com/using-react-with-webpack-tutorial/)
   - [Webpack Hot Reloading and React](http://ctheu.com/2015/12/29/webpack-hot-reloading-and-react-how/)
+- [HotModuleReplacementPlugin](https://webpack.github.io/docs/list-of-plugins.html#hotmodulereplacementplugin)
+- [NoErrorsPlugin](https://webpack.github.io/docs/list-of-plugins.html#noerrorsplugin)
